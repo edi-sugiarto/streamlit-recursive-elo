@@ -2,10 +2,11 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-from server.utils import load_final_uuid_rating, load_userdata_named, load_final_upid_rating, load_time_per_day, load_cohort_data, set_page_config_default
+from server.utils import load_final_uuid_rating, load_userdata_named, load_final_upid_rating, load_time_per_day, load_cohort_data, set_page_config_default, apply_custom_css
 
 # Set Streamlit page configuration
 set_page_config_default()
+apply_custom_css()
 
 # Load data
 df_final_uuid_rating = load_final_uuid_rating()
